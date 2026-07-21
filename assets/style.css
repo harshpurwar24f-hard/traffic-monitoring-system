@@ -1,0 +1,162 @@
+/* ===========================
+   Google Font
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===========================
+   Main Background
+=========================== */
+
+.stApp{
+    background: linear-gradient(135deg,#0f172a,#111827,#1e293b);
+}
+
+/* ===========================
+   Remove Default Padding
+=========================== */
+
+.block-container{
+    padding-top:2rem;
+    padding-bottom:2rem;
+}
+
+/* ===========================
+   Hero Section
+=========================== */
+
+.hero{
+
+    text-align:center;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    box-shadow:0 8px 30px rgba(0,0,0,0.4);
+
+    margin-bottom:30px;
+
+}
+
+.hero h1{
+
+    color:white;
+
+    font-size:48px;
+
+    margin-bottom:10px;
+
+}
+
+.hero p{
+
+    color:#cbd5e1;
+
+    font-size:20px;
+
+}
+
+/* ===========================
+   Feature Cards
+=========================== */
+
+.feature-card{
+
+    background:rgba(255,255,255,0.08);
+
+    border-radius:18px;
+
+    padding:25px;
+
+    text-align:center;
+
+    color:white;
+
+    transition:0.3s;
+
+    border:1px solid rgba(255,255,255,0.15);
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0px 10px 25px rgba(0,255,255,0.25);
+
+}
+
+/* ===========================
+   Upload Box
+=========================== */
+
+[data-testid="stFileUploader"]{
+
+    border-radius:18px;
+
+    border:2px dashed #38bdf8;
+
+    background:rgba(255,255,255,0.05);
+
+    padding:20px;
+
+}
+
+/* ===========================
+   Button
+=========================== */
+
+.stButton button{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:14px 30px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:0.3s;
+
+}
+
+.stButton button:hover{
+
+    background:#1d4ed8;
+
+    transform:scale(1.04);
+
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+.footer{
+
+    margin-top:50px;
+
+    text-align:center;
+
+    color:#94a3b8;
+
+    font-size:14px;
+
+}
